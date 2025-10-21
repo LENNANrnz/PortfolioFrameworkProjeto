@@ -1,0 +1,16 @@
+package Projeto.Portfolio.Controllers;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/api/usuarios")
+public class PrincipalController {
+	 // Endpoint para criar usuário
+    @PostMapping
+    public String criarUsuario(@RequestBody UsuarioDTO usuario) {
+        // Aqui você colocaria a lógica de salvar no banco
+        return "Usuário " + usuario.getNome() + " criado com sucesso!";
+    }
+}
